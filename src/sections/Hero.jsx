@@ -116,7 +116,7 @@ const Hero = () => {
           {/* Right Column - Profile Image */}
           <div className="relative animate-fade-in animation-delay-300">
             {/* Profile Images */}
-            <div className="relative max-w-md mx-auto">
+            <div className="relative max-w-md mr-auto lg:mx-auto">
               <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse" />
               <div className="relative glass rounded-3xl p-2 glow-border ">
                 <img
